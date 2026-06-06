@@ -1,0 +1,643 @@
+[
+  {
+    "id": 1,
+    "title": "Chapter Cover - Ode to Autumn",
+    "isCover": true,
+    "author": "John Keats",
+    "authorSubtitle": "1795 – 1821 | Quintessential English Romantic Poet",
+    "description": "John Keats was one of the greatest poets of the English Romantic movement. He trained as a surgeon before committing fully to poetry. Despite his premature death from tuberculosis at the age of 25, he left a legacy of some of the most celebrated sensory odes in history.",
+    "introText": "This quiz covers John Keats's biography, the poem stanzas, imagery, key line completions, and authentic BSEB PYQs.",
+    "mcqs": []
+  },
+  {
+    "id": 2,
+    "title": "Poet Biography & Historical Context",
+    "mcqs": [
+      {
+        "section": "biography",
+        "q": "What is the lifespan of John Keats as mentioned in the textbook?",
+        "options": [
+          "1795-1821",
+          "1785-1815",
+          "1801-1830",
+          "1790-1825"
+        ],
+        "ans": 0,
+        "explanation": "John Keats was born in 1795 and died in 1821 at a very young age.\n\nहिंदी: जॉन कीट्स का जन्म 1795 में हुआ था और उनकी मृत्यु 1821 में बहुत कम उम्र में हो गई थी।"
+      },
+      {
+        "section": "biography",
+        "q": "In which city was John Keats born?",
+        "options": [
+          "Finsbury, London",
+          "Stratford-upon-Avon",
+          "Dublin",
+          "Portsmouth"
+        ],
+        "ans": 0,
+        "explanation": "John Keats was born at Finsbury, London.\n\nहिंदी: जॉन कीट्स का जन्म फिन्सबरी, लंदन में हुआ था।"
+      },
+      {
+        "section": "biography",
+        "q": "Where did John Keats receive his school education?",
+        "options": [
+          "Eton College",
+          "Clarke's School at Enfield",
+          "Oxford High School",
+          "Westminster School"
+        ],
+        "ans": 1,
+        "explanation": "John Keats studied at Clarke's School at Enfield, near London.\n\nहिंदी: जॉन कीट्स ने लंदन के पास एनफील्ड में क्लार्क्स स्कूल (Clarke's School) में अपनी स्कूली शिक्षा प्राप्त की थी।"
+      },
+      {
+        "section": "biography",
+        "q": "John Keats was a voracious reader, showing a keen interest in which classical mythology?",
+        "options": [
+          "Roman mythology",
+          "Greek mythology",
+          "Norse mythology",
+          "Egyptian mythology"
+        ],
+        "ans": 1,
+        "explanation": "Keats was an avid reader who developed a deep love and interest in Greek mythology.\n\nहिंदी: कीट्स एक उत्सुक पाठक थे जिन्होंने ग्रीक पौराणिक कथाओं (Greek mythology) में गहरा प्रेम और रुचि विकसित की थी।"
+      },
+      {
+        "section": "biography",
+        "q": "Which classical epic did John Keats begin translating during his school days?",
+        "options": [
+          "Homer's Odyssey",
+          "Dante's Divine Comedy",
+          "Virgil's Aeneid",
+          "Homer's Iliad"
+        ],
+        "ans": 2,
+        "explanation": "Keats showed his literary inclination by starting a translation of Virgil's epic, the Aeneid.\n\nहिंदी: कीट्स ने वर्जिल के महाकाव्य एनीड (Aeneid) का अनुवाद शुरू करके अपनी साहित्यिक रुचि का परिचय दिया था।"
+      },
+      {
+        "section": "biography",
+        "q": "Whose poetic work, particularly 'The Faerie Queene', awakened John Keats's poetic genius?",
+        "options": [
+          "William Shakespeare",
+          "Edmund Spenser",
+          "Geoffrey Chaucer",
+          "John Milton"
+        ],
+        "ans": 1,
+        "explanation": "His reading of Edmund Spenser's 'The Faerie Queene' was pivotal in awakening his genius for writing poetry.\n\nहिंदी: एडमंड स्पेंसर की 'द फेयरी क्वीन' (The Faerie Queene) को पढ़ने से उनकी काव्य प्रतिभा जागृत हुई जो एक महत्वपूर्ण मोड़ था।"
+      },
+      {
+        "section": "biography",
+        "q": "What was the title of John Keats's first poem, written in 1814?",
+        "options": [
+          "Ode on a Grecian Urn",
+          "Ode to a Nightingale",
+          "Lines in Imitation of Spenser",
+          "Endymion"
+        ],
+        "ans": 2,
+        "explanation": "His very first poem was 'Lines in Imitation of Spenser', written in 1814.\n\nहिंदी: उनकी सबसे पहली कविता 'लाइन्स इन इमिटेशन ऑफ स्पेंसर' (Lines in Imitation of Spenser) थी, जिसे 1814 में लिखा गया था।"
+      },
+      {
+        "section": "biography",
+        "q": "Before committing fully to writing poetry, John Keats trained as a ______.",
+        "options": [
+          "lawyer",
+          "surgeon",
+          "school teacher",
+          "merchant"
+        ],
+        "ans": 1,
+        "explanation": "Keats trained as a surgeon and apothecary, but later chose to dedicate his life entirely to poetry.\n\nहिंदी: कीट्स ने एक सर्जन (शल्य चिकित्सक) के रूप में प्रशिक्षण लिया था, लेकिन बाद में उन्होंने अपना जीवन पूरी तरह से कविता के प्रति समर्पित करने का फैसला किया।"
+      },
+      {
+        "section": "biography",
+        "q": "With which literary figure and editor of 'The Examiner' was John Keats closely associated?",
+        "options": [
+          "Leigh Hunt",
+          "William Wordsworth",
+          "Lord Byron",
+          "Percy Bysshe Shelley"
+        ],
+        "ans": 0,
+        "explanation": "John Keats was closely associated with Leigh Hunt and became a member of his circle of writers.\n\nहिंदी: जॉन कीट्स लेह हंट (Leigh Hunt) से निकटता से जुड़े थे और उनके लेखक मंडल के सदस्य बन गए थे।"
+      },
+      {
+        "section": "biography",
+        "q": "From what fatal illness did John Keats die in Rome, Italy, in 1821?",
+        "options": [
+          "Cholera",
+          "Smallpox",
+          "Tuberculosis",
+          "Typhoid"
+        ],
+        "ans": 2,
+        "explanation": "John Keats died of tuberculosis, a serious lung infection, in Rome in 1821.\n\nहिंदी: जॉन कीट्स की मृत्यु 1821 में रोम में तपेदिक (Tuberculosis/टीबी), जो कि फेफड़ों का एक गंभीर संक्रमण है, के कारण हुई थी।"
+      },
+      {
+        "section": "biography",
+        "q": "How old was John Keats when he passed away in 1821?",
+        "options": [
+          "21 years old",
+          "25 years old",
+          "30 years old",
+          "35 years old"
+        ],
+        "ans": 1,
+        "explanation": "Keats died at the very young age of 25, cut short in a highly promising poetic career.\n\nहिंदी: कीट्स की मृत्यु मात्र 25 वर्ष की अत्यंत युवावस्था में हुई, जिससे उनका अत्यधिक होनहार काव्य जीवन समय से पहले समाप्त हो गया।"
+      },
+      {
+        "section": "biography",
+        "q": "Which of the following works is NOT written by John Keats?",
+        "options": [
+          "Ode to a Nightingale",
+          "Lamia",
+          "The Soldier",
+          "Hyperion"
+        ],
+        "ans": 2,
+        "explanation": "'The Soldier' was written by Rupert Brooke, not John Keats. The other works are Keats's famous creations.\n\nहिंदी: 'द सोल्जर' रूपर्ट ब्रुक द्वारा लिखी गई थी, जॉन कीट्स द्वारा नहीं। अन्य रचनाएँ कीट्स की प्रसिद्ध कृतियाँ हैं।"
+      },
+      {
+        "section": "biography",
+        "q": "In which year was John Keats's first volume of poetry, titled 'Poems', published?",
+        "options": [
+          "1814",
+          "1817",
+          "1819",
+          "1821"
+        ],
+        "ans": 1,
+        "explanation": "His first volume of poetry, titled 'Poems', was published in 1817.\n\nहिंदी: उनकी कविताओं का पहला संग्रह, जिसका शीर्षक 'Poems' था, 1817 में प्रकाशित हुआ था।"
+      },
+      {
+        "section": "biography",
+        "q": "Which poetic work of John Keats was published in 1818 and appreciated by Leigh Hunt?",
+        "options": [
+          "Lamia",
+          "Hyperion",
+          "Endymion",
+          "Isabella"
+        ],
+        "ans": 2,
+        "explanation": "Keats published 'Endymion' in 1818, which was appreciated by Leigh Hunt.\n\nहिंदी: कीट्स ने 1818 में 'एंडिमियन' (Endymion) प्रकाशित की थी, जिसकी सराहना लेह हंट ने की थी।"
+      },
+      {
+        "section": "biography",
+        "q": "In which year was the famous poem 'Ode to Autumn' composed by John Keats?",
+        "options": [
+          "1814",
+          "1817",
+          "1819",
+          "1821"
+        ],
+        "ans": 2,
+        "explanation": "John Keats composed 'Ode to Autumn' in September 1819, during one of his most productive years.\n\nहिंदी: जॉन कीट्स ने सितंबर 1819 में 'ओड टू ऑटम' की रचना की थी, जो उनके सबसे रचनात्मक वर्षों में से एक था।"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Poem Text - Line Completions",
+    "mcqs": [
+      {
+        "section": "line_completion",
+        "q": "In the first stanza, Autumn is described as the close bosom-friend of which celestial body?",
+        "options": [
+          "the silent moon",
+          "the maturing sun",
+          "the morning star",
+          "the summer sky"
+        ],
+        "ans": 1,
+        "explanation": "The poem calls Autumn the 'Close bosom-friend of the maturing sun;'.\n\nहिंदी: कविता में शरद ऋतु को 'maturing sun' (परिपक्व होते सूर्य) का घनिष्ठ मित्र (bosom-friend) कहा गया है।"
+      },
+      {
+        "section": "line_completion",
+        "q": "Autumn conspires with the maturing sun how to load and bless with fruit the ______ that round the thatch-eves run.",
+        "options": [
+          "vines",
+          "branches",
+          "bushes",
+          "creepers"
+        ],
+        "ans": 0,
+        "explanation": "The line is: 'Conspiring with him how to load and bless / With fruit the vines that round the thatch-eves run;'.\n\nहिंदी: पंक्ति है: 'Conspiring with him how to load and bless / With fruit the vines that round the thatch-eves run;' (छप्पर के किनारों के चारों ओर फैली लताओं को फलों से लादना)।"
+      },
+      {
+        "section": "line_completion",
+        "q": "Which trees are to be bent with apples according to the conspiratorial plans of Autumn and the sun?",
+        "options": [
+          "the moss'd cottage-trees",
+          "the tall forest oaks",
+          "the garden cherry-trees",
+          "the orchard peach-trees"
+        ],
+        "ans": 0,
+        "explanation": "The poem states: 'To bend with apples the moss'd cottage-trees,'.\n\nहिंदी: कविता कहती है: 'To bend with apples the moss'd cottage-trees,' (झोपड़ी के पास के काई लगे सेब के पेड़ों को झुकाना)।"
+      },
+      {
+        "section": "line_completion",
+        "q": "Complete the line: 'And fill all fruit with ______ to the core;'",
+        "options": [
+          "sweetness",
+          "juiciness",
+          "ripeness",
+          "redness"
+        ],
+        "ans": 2,
+        "explanation": "The line is: 'And fill all fruit with ripeness to the core;'.\n\nहिंदी: पंक्ति है: 'And fill all fruit with ripeness to the core;' (सभी फलों को अंदर तक पकेपन से भर देना)।"
+      },
+      {
+        "section": "line_completion",
+        "q": "In the first stanza, what does Autumn plan to swell and plump with a sweet kernel?",
+        "options": [
+          "the gourd and hazel shells",
+          "the apples and pears",
+          "the grapes and berries",
+          "the wheat and barley"
+        ],
+        "ans": 0,
+        "explanation": "The poem states: 'To swell the gourd, and plump the hazel shells / With a sweet kernel;'.\n\nहिंदी: कविता में कहा गया है: 'To swell the gourd, and plump the hazel shells / With a sweet kernel;' (लौकी को फुलाना और हेज़ल के छिलकों को मीठे गूदे से भरना)।"
+      },
+      {
+        "section": "line_completion",
+        "q": "Why do the bees think that warm days will never cease?",
+        "options": [
+          "Because winter is delayed",
+          "Because Summer has o'er-brimm'd their clammy cells",
+          "Because flowers bloom all year",
+          "Because the sun is very hot"
+        ],
+        "ans": 1,
+        "explanation": "The bees think so because: 'For Summer has o'er-brimm'd their clammy cells.'\n\nहिंदी: मधुमक्खियां ऐसा सोचती हैं क्योंकि गर्मी ने उनके शहद के छत्तों को ऊपर तक लबालब भर दिया है।"
+      },
+      {
+        "section": "line_completion",
+        "q": "Where can Autumn be found sitting careless when one looks abroad during harvest time?",
+        "options": [
+          "in the wheat fields",
+          "on a granary floor",
+          "beside the river bank",
+          "under the apple tree"
+        ],
+        "ans": 1,
+        "explanation": "The poem states: 'Sometimes whoever seeks abroad may find / Thee sitting careless on a granary floor,'.\n\nहिंदी: कविता कहती है: 'Sometimes whoever seeks abroad may find / Thee sitting careless on a granary floor,' (अनाज भंडार के फर्श पर लापरवाही से बैठा हुआ)।"
+      },
+      {
+        "section": "line_completion",
+        "q": "Complete the line describing Autumn's hair: 'Thy hair soft-lifted by the ______ wind;'",
+        "options": [
+          "blowing",
+          "winnowing",
+          "gentle",
+          "cold"
+        ],
+        "ans": 1,
+        "explanation": "The line is: 'Thy hair soft-lifted by the winnowing wind;'.\n\nहिंदी: पंक्ति है: 'Thy hair soft-lifted by the winnowing wind;' (अनाज साफ करने वाली हवा से उड़ते बाल)।"
+      },
+      {
+        "section": "line_completion",
+        "q": "Where is Autumn described as sleeping soundly, drowsed with the fume of poppies?",
+        "options": [
+          "under the shade of a tree",
+          "on a half-reap'd furrow",
+          "near the cider-press",
+          "across the running brook"
+        ],
+        "ans": 1,
+        "explanation": "The line is: 'Or on a half-reap'd furrow sound asleep, / Drows'd with the fume of poppies...'.\n\nहिंदी: पंक्ति है: 'Or on a half-reap'd furrow sound asleep, / Drows'd with the fume of poppies...' (अफीम की महक से मदहोश होकर आधी कटी हुई क्यारी पर सोया हुआ)।"
+      },
+      {
+        "section": "line_completion",
+        "q": "What does the hook (sickle) of Autumn spare while she is asleep on the furrow?",
+        "options": [
+          "the next swath and all its twined flowers",
+          "the ripe wheat grains",
+          "the dry grass stalks",
+          "the green leaves of the vines"
+        ],
+        "ans": 0,
+        "explanation": "The poem states: '...while thy hook / Spares the next swath and all its twined flowers:'.\n\nहिंदी: कविता में लिखा है: '...while thy hook / Spares the next swath and all its twined flowers:' (शरद ऋतु की हँसिया अगली कतार और उसके लिपटे फूलों को छोड़ देती है)।"
+      },
+      {
+        "section": "line_completion",
+        "q": "With what does Autumn keep steady her laden head across a brook in the second stanza?",
+        "options": [
+          "a basket of fruits",
+          "like a gleaner",
+          "a bundle of wood",
+          "a jar of cider"
+        ],
+        "ans": 1,
+        "explanation": "The line is: 'And sometimes like a gleaner thou dost keep / Steady thy laden head across a brook;'.\n\nहिंदी: पंक्ति है: 'And sometimes like a gleaner thou dost keep / Steady thy laden head across a brook;' (एक अनाज बीनने वाले की तरह नदी पार करते हुए सिर पर भार संतुलित रखना)।"
+      },
+      {
+        "section": "line_completion",
+        "q": "What does Autumn watch with a 'patient look' hours by hours?",
+        "options": [
+          "the gathering swallows",
+          "the clouds in the sky",
+          "the last oozings of a cyder-press",
+          "the gnats in the river sallows"
+        ],
+        "ans": 2,
+        "explanation": "The poem states: 'Or by a cyder-press, with patient look, / Thou watchest the last oozings hours by hours.'\n\nहिंदी: कविता में कहा गया है: 'Or by a cyder-press, with patient look, / Thou watchest the last oozings hours by hours.' (सेब के रस की अंतिम बूंदों को धैर्यपूर्वक टपकते देखना)।"
+      },
+      {
+        "section": "line_completion",
+        "q": "What question does the poet ask at the beginning of the third stanza?",
+        "options": [
+          "Where are the songs of Spring?",
+          "Where has the Summer gone?",
+          "Why is the winter so cold?",
+          "Where are the flowers of Autumn?"
+        ],
+        "ans": 0,
+        "explanation": "The third stanza starts with: 'Where are the songs of Spring? Ay, where are they?'.\n\nहिंदी: तीसरा पद इस प्रश्न से शुरू होता है: 'Where are the songs of Spring? Ay, where are they?' (वसन्त के गीत कहाँ हैं?)।"
+      },
+      {
+        "section": "line_completion",
+        "q": "What touch the stubble-plains with rosy hue during the soft-dying day?",
+        "options": [
+          "the gentle winds",
+          "the barred clouds",
+          "the evening shadows",
+          "the falling leaves"
+        ],
+        "ans": 1,
+        "explanation": "The line is: 'While barred clouds bloom the soft-dying day, / And touch the stubble-plains with rosy hue;'.\n\nहिंदी: पंक्ति है: 'While barred clouds bloom the soft-dying day, / And touch the stubble-plains with rosy hue;' (पट्टीदार बादल कटे हुए खेतों को गुलाबी रंग से छूते हैं)।"
+      },
+      {
+        "section": "line_completion",
+        "q": "Which insects mourn in a 'wailful choir' among the river sallows?",
+        "options": [
+          "hedge-crickets",
+          "small gnats",
+          "bees",
+          "swallows"
+        ],
+        "ans": 1,
+        "explanation": "The poem mentions: 'Then in a wailful choir the small gnats mourn / Among the river sallows...'.\n\nहिंदी: कविता में उल्लेख है: 'Then in a wailful choir the small gnats mourn / Among the river sallows...' (नदी के किनारे छोटे मच्छरों या भुनगों का शोकगीत गाना)।"
+      },
+      {
+        "section": "line_completion",
+        "q": "In the final stanza, what do full-grown lambs do from the hilly bourn?",
+        "options": [
+          "sing softly",
+          "loud bleat",
+          "sleep silently",
+          "run around"
+        ],
+        "ans": 1,
+        "explanation": "The line is: 'And full-grown lambs loud bleat from hilly bourn;'.\n\nहिंदी: पंक्ति है: 'And full-grown lambs loud bleat from hilly bourn;' (मेमने पहाड़ी सीमा से जोर से मिमियाते हैं)।"
+      },
+      {
+        "section": "line_completion",
+        "q": "What bird whistles from a garden-croft with a treble soft?",
+        "options": [
+          "the swallow",
+          "the red-breast",
+          "the nightingale",
+          "the cuckoo"
+        ],
+        "ans": 1,
+        "explanation": "The poem states: '...and now with treble soft / The red-breast whistles from a garden-croft;'.\n\nहिंदी: कविता में कहा गया है: 'The red-breast whistles from a garden-croft;' (बगीचे के एक कोने से रोबिन या लाल छाती वाले पक्षी का सीटी बजाना)।"
+      },
+      {
+        "section": "line_completion",
+        "q": "Complete the final line of the poem: 'And gathering ______ twitter in the skies.'",
+        "options": [
+          "swallows",
+          "sparrows",
+          "robins",
+          "larks"
+        ],
+        "ans": 0,
+        "explanation": "The very last line of the poem is: 'And gathering swallows twitter in the skies.'\n\nहिंदी: कविता की अंतिम पंक्ति है: 'And gathering swallows twitter in the skies.' (और आकाश में अबाबील चहचहाती हैं)।"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Bihar Board Previous Year Questions (PYQs)",
+    "mcqs": [
+      {
+        "section": "pyq",
+        "q": "[BSEB 2024] 'Ode to Autumn' is composed by ______.",
+        "options": [
+          "John Donne",
+          "John Milton",
+          "John Keats",
+          "Rupert Brooke"
+        ],
+        "ans": 2,
+        "explanation": "This famous ode is composed by John Keats.\n\nहिंदी: यह प्रसिद्ध ओड जॉन कीट्स द्वारा रचित है।"
+      },
+      {
+        "section": "pyq",
+        "q": "[BSEB 2024] Autumn is a season of mellow ______.",
+        "options": [
+          "fruitlessness",
+          "wind",
+          "fruitfulness",
+          "rain"
+        ],
+        "ans": 2,
+        "explanation": "The poem opens with: 'Season of mists and mellow fruitfulness,'.\n\nहिंदी: कविता इस पंक्ति से शुरू होती है: 'Season of mists and mellow fruitfulness,'।"
+      },
+      {
+        "section": "pyq",
+        "q": "[BSEB 2023] John Keats is a ______ poet.",
+        "options": [
+          "Metaphysical",
+          "Romantic",
+          "Modern",
+          "Victorian"
+        ],
+        "ans": 1,
+        "explanation": "He is one of the key poets of the Romantic movement in English literature.\n\nहिंदी: वे अंग्रेजी साहित्य में रोमांटिक आंदोलन के प्रमुख कवियों में से एक हैं।"
+      },
+      {
+        "section": "pyq",
+        "q": "[BSEB 2023] Each stanza of 'Ode to Autumn' consists of ______ lines.",
+        "options": [
+          "10 lines",
+          "11 lines",
+          "12 lines",
+          "14 lines"
+        ],
+        "ans": 1,
+        "explanation": "Unlike some of his other odes, each of the three stanzas of 'To Autumn' has 11 lines.\n\nहिंदी: उनके कुछ अन्य ओड्स के विपरीत, 'टू ऑटम' के तीन पदों में से प्रत्येक पद में 11 पंक्तियाँ हैं।"
+      },
+      {
+        "section": "pyq",
+        "q": "[BSEB 2022] 'And gathering swallows twitter in the skies' is taken from ______.",
+        "options": [
+          "The Soldier",
+          "Ode to Autumn",
+          "Snake",
+          "Fire-Hymn"
+        ],
+        "ans": 1,
+        "explanation": "This is the very last line of John Keats's 'Ode to Autumn'.\n\nहिंदी: यह जॉन कीट्स की कविता 'ओड टू ऑटम' की अंतिम पंक्ति है।"
+      },
+      {
+        "section": "pyq",
+        "q": "[BSEB 2022] Keats died of tuberculosis at the age of ______.",
+        "options": [
+          "21",
+          "25",
+          "30",
+          "35"
+        ],
+        "ans": 1,
+        "explanation": "He died in Rome in 1821 at the extremely young age of 25.\n\nहिंदी: उनकी मृत्यु 1821 में रोम में मात्र 25 वर्ष की अत्यंत युवावस्था में हुई थी।"
+      },
+      {
+        "section": "pyq",
+        "q": "[BSEB 2021] Who has been personified in 'Ode to Autumn'?",
+        "options": [
+          "Spring",
+          "Summer",
+          "Autumn",
+          "Winter"
+        ],
+        "ans": 2,
+        "explanation": "The season of Autumn is personified as a harvester, winnower, and cider-press watcher.\n\nहिंदी: शरद ऋतु (Autumn) को एक फसल काटने वाले, अनाज फटकने वाले और सेब का रस निकालने वाले के रूप में चित्रित किया गया है।"
+      },
+      {
+        "section": "pyq",
+        "q": "[BSEB 2020] 'Season of mists and mellow fruitfulness' is written by ______.",
+        "options": [
+          "John Donne",
+          "John Keats",
+          "Rupert Brooke",
+          "Walter de la Mare"
+        ],
+        "ans": 1,
+        "explanation": "This famous opening line is written by John Keats.\n\nहिंदी: यह प्रसिद्ध प्रारंभिक पंक्ति जॉन कीट्स द्वारा लिखी गई है।"
+      },
+      {
+        "section": "pyq",
+        "q": "[BSEB 2019] John Keats belonged to ______.",
+        "options": [
+          "Great Britain / England",
+          "America",
+          "Ireland",
+          "Germany"
+        ],
+        "ans": 0,
+        "explanation": "John Keats was an English poet born in London, England.\n\nहिंदी: जॉन कीट्स एक अंग्रेजी कवि थे जिनका जन्म लंदन, इंग्लैंड में हुआ था।"
+      },
+      {
+        "section": "pyq",
+        "q": "[BSEB 2018] Autumn starts with the departure of the ______ season.",
+        "options": [
+          "Winter",
+          "Spring",
+          "Rainy",
+          "Summer"
+        ],
+        "ans": 3,
+        "explanation": "Autumn follows immediately after the departure of the hot summer season.\n\nहिंदी: शरद ऋतु गर्म गर्मी के मौसम (Summer) के प्रस्थान के तुरंत बाद शुरू होती है।"
+      },
+      {
+        "section": "pyq",
+        "q": "[BSEB 2017] Keats was interested in which of the following sports in his boyhood?",
+        "options": [
+          "Football and tennis",
+          "Rowing and swimming",
+          "Cricket and boxing",
+          "Rugby and hockey"
+        ],
+        "ans": 2,
+        "explanation": "During his boyhood, Keats was deeply interested in sports, particularly cricket and boxing.\n\nहिंदी: अपने लड़कपन में, कीट्स की खेलों में गहरी रुचि थी, विशेष रूप से क्रिकेट और मुक्केबाजी में।"
+      }
+    ]
+  },
+  {
+    "id": -99,
+    "isSeparator": true,
+    "title": "Section Separator",
+    "heading": "Extra Practice Section",
+    "subheading": "Textbook Gap-Fillers & True/False Statements"
+  },
+  {
+    "id": 6,
+    "title": "Extra Practice (Textbook Gap-Fillers)",
+    "mcqs": [
+      {
+        "section": "extra",
+        "q": "What note or theme is central to the overall depiction of Autumn in the poem?",
+        "options": [
+          "Abundance, fulfillment, and maturity",
+          "Gloom, cold, and decay",
+          "Rebirth and early spring flowers",
+          "Violent storms and destruction"
+        ],
+        "ans": 0,
+        "explanation": "The poem focuses on the theme of harvest, abundance, fulfillment, and natural maturity.\n\nहिंदी: यह कविता फसल, प्रचुरता, पूर्ति और प्राकृतिक परिपक्वता के विषय पर केंद्रित है।"
+      },
+      {
+        "section": "extra",
+        "q": "In the poem 'Ode to Autumn', the three stanzas depict different phases of the season. What is the main focus of the second stanza?",
+        "options": [
+          "The visual activities of harvesting and personification of Autumn as a worker",
+          "The spring songs and early morning frost",
+          "The winter rains and bare branches",
+          "The sowing of seeds and plowing of fields"
+        ],
+        "ans": 0,
+        "explanation": "The second stanza of the poem describes Autumn personified in various forms—sitting on a granary floor, sleeping on a half-reaped furrow, keeping steady a laden head across a brook, and watching a cider-press.\n\nहिंदी: कविता का दूसरा पद शरद ऋतु को विभिन्न रूपों में चित्रित करता है—जैसे अनाज के फर्श पर बैठना, आधी कटी क्यारी पर सोना, और सेब का रस निकालने वाली मशीन को देखना।"
+      },
+      {
+        "section": "extra",
+        "q": "What literary device is most prominently used when Keats describes Autumn as a close bosom-friend of the maturing sun, conspiring and watching the cider-press?",
+        "options": [
+          "Metaphor",
+          "Personification",
+          "Simile",
+          "Hyperbole"
+        ],
+        "ans": 1,
+        "explanation": "Keats uses personification to represent the season of Autumn as a living entity acting as a bosom-friend, sleeping, and watching.\n\nहिंदी: कीट्स शरद ऋतु (Autumn) को एक जीवित प्राणी के रूप में दर्शाने के लिए मानवीकरण (Personification) का उपयोग करते हैं।"
+      },
+      {
+        "section": "extra",
+        "q": "Which of the following sensory details is NOT highlighted in the third stanza of 'Ode to Autumn'?",
+        "options": [
+          "The mourning of small gnats in a wailful choir",
+          "The loud bleating of full-grown lambs from the hilly bourn",
+          "The roaring of ocean waves on the rocky shore",
+          "The whistling of the red-breast from a garden-croft"
+        ],
+        "ans": 2,
+        "explanation": "The third stanza focuses on the sounds of autumn, including gnats, lambs, red-breasts, and swallows, but not ocean waves.\n\nहिंदी: तीसरे पद में शरद ऋतु की आवाजों जैसे मच्छरों, मेमनों, और रोबिन पक्षी का वर्णन है, लेकिन समुद्र की लहरों का नहीं।"
+      },
+      {
+        "section": "extra",
+        "q": "What does the 'hook' represent when it is described as sparing 'the next swath and all its twined flowers'?",
+        "options": [
+          "A shepherd's crook",
+          "A harvester's sickle",
+          "A writer's pen",
+          "A gardener's spade"
+        ],
+        "ans": 1,
+        "explanation": "The hook refers to a sickle used by harvesters to cut grain, which is spared while Autumn is asleep.\n\nहिंदी: 'हुक' (hook) का तात्पर्य फसल काटने वाले की हँसिया (sickle) से है, जिसका उपयोग अनाज काटने के लिए किया जाता है।"
+      },
+      {
+        "section": "extra",
+        "q": "In 'Ode to Autumn', Keats describes the day in the third stanza as 'soft-dying'. What atmosphere does this phrase create?",
+        "options": [
+          "A peaceful, gentle transition and sense of calm ending",
+          "A terrifying and chaotic thunderstorm",
+          "An energetic and noisy festival",
+          "A cold and barren winter morning"
+        ],
+        "ans": 0,
+        "explanation": "The phrase 'soft-dying day' creates a peaceful, gentle, and reflective atmosphere of transition.\n\nहिंदी: 'soft-dying day' (धीरे-धीरे समाप्त होता दिन) वाक्यांश शरद ऋतु के दिन के अंत का एक शांत, शांतिपूर्ण और विचारशील वातावरण बनाता है।"
+      }
+    ]
+  }
+]
